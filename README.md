@@ -88,12 +88,14 @@ Toute contribution doit privilégier l'exactitude technique, la clarté et la re
 
 Consultez le fichier `CONTRIBUTING.md` pour connaître les modalités de contribution.
 
-## 📜 Licences
+## Licences
 
-Le projet utilise deux licences selon la nature des contenus :
+- Documentation et schémas originaux :
+  CC BY-SA 4.0.
+- Code source et scripts :
+  MIT License.
 
-- **Documentation pédagogique et schémas originaux :** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
-- **Code source et scripts :** [MIT License](https://opensource.org/license/mit).
+Voir `LICENSE` et `LICENSE-DOCS`.
 
 Les licences et leurs périmètres respectifs sont précisés dans le dépôt.
 
